@@ -1,0 +1,24 @@
+[package]
+name = "papageno"
+version = "0.1.0"
+edition = "2021"
+description = "Search DADA2 truncLen values by actually running the real dada2 pipeline (filter -> derep -> learnErrors -> dada -> mergePairs -> chimera detection) on a subsampled dataset, scoring by real per-sample read-survival statistics."
+authors = ["Masafumi Harada <https://github.com/haradama>"]
+license = "MIT"
+repository = "https://github.com/haradama/papageno"
+homepage = "https://github.com/haradama/papageno"
+readme = "../README.md"
+keywords = ["bioinformatics", "dada2", "amplicon", "fastq", "metabarcoding"]
+categories = ["science", "command-line-utilities"]
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.5", features = ["derive"] }
+papageno-core = { path = "../papageno-core" }
+rand = "0.8"
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
