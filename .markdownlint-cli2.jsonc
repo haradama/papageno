@@ -1,0 +1,12 @@
+{
+  // Shared markdownlint configuration for the workspace docs.
+  "config": {
+    "default": true,
+    // Prose is hard-wrapped by hand, and tables/code exceed 80 columns.
+    "MD013": false,
+    // Allow the same heading text (e.g. "Changed") in different sections.
+    "MD024": { "siblings_only": true }
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules", "reference", "target"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "papageno-docs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Documentation linting for the papageno workspace",
+  "scripts": {
+    "lint": "npm run lint:md && npm run lint:text",
+    "lint:md": "markdownlint-cli2 \"**/*.md\"",
+    "lint:text": "textlint \"**/*.md\"",
+    "lint:fix": "markdownlint-cli2 --fix \"**/*.md\" && textlint --fix \"**/*.md\""
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.23.1",
+    "textlint": "^15.7.1",
+    "textlint-rule-common-misspellings": "^1.0.1",
+    "textlint-rule-terminology": "^5.2.16",
+    "textlint-rule-write-good": "^2.0.0"
+  }
+}
