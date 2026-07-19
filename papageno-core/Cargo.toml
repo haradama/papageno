@@ -1,0 +1,15 @@
+[package]
+name = "papageno-core"
+version = "0.1.0"
+edition = "2021"
+description = "A self-contained Rust port of the dada2 amplicon denoising pipeline (filterAndTrim -> derepFastq -> learnErrors -> dada() -> mergePairs -> removeBimeraDenovo). A translation of dada2's own copyrighted C++/R source, so licensed to match (LGPL-3.0-or-later) -- see the workspace root README's \"License\" section."
+license = "LGPL-3.0-or-later"
+repository = "https://github.com/haradama/papageno"
+
+[dependencies]
+needletail = "0.5"
+rayon = "1.10"
+
+[dev-dependencies]
+serde_json = "1"
+tempfile = "3"
