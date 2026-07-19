@@ -1,0 +1,3 @@
+[submodule "reference/dada2"]
+	path = reference/dada2
+	url = https://github.com/benjjneb/dada2.git
